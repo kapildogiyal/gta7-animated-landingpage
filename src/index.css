@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@font-face{
+  font-family: "pricedown";
+  src: url("./pricedown.otf");
+}
+html , body{
+  font-family: "pricedown";
+}
+.grand{
+  animation: grand 0.7s normal forwards ease-in-out ;
+}
+@keyframes grand {
+  from {
+    transform: translatey(-200%);
+  }
+  to {
+    transform: translatey(0);
+  }
+}
+.theft{
+  animation: theft 0.7s normal forwards ease-in-out ;
+}
+@keyframes theft {
+  from {
+    transform: translatex(200%);
+  }
+  to {
+    transform: translatex(0);
+  }
+}
+.auto{
+  animation: slideup 0.7s normal forwards ease-in-out ;
+}
+@keyframes slideup {
+  from {
+    transform: translatey(200%);
+  }
+  to {
+    transform: translatey(0);
+  }
+}
